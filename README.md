@@ -1,5 +1,5 @@
 ## E-Commerce Sales and Shipping Analysis (Excel)
-An end to end e-commerce sale analysis project built in **Microsoft Excel**, transforming 51287 raw transaction records into an interactive KPI dashboard to evaluate revenue drivers , regional performance, and shipping cost efficiently.
+An end to end e-commerce sale analysis project built in **Microsoft Excel**, transforming 51287 raw transaction records into an interactive KPI dashboard to evaluate revenue , regional performance, and shipping cost efficiently.
 **Dashboard**
 ![Dashboard](screenshots/dashboard.png)
 
@@ -14,7 +14,7 @@ An end to end e-commerce sale analysis project built in **Microsoft Excel**, tra
 - Build an interactive Excel dashboard with dynamic slicers and timelines
 
 ## Key Insights
-- **Category Performance** : **Fashion** dominates at **$5212.10K (65% of total sales)**, followed by Home & Furniture(16%) , Auto & Accessories(14%) and Electronics(5%). Top selling products include T-shirts, Titak watches , Running shoes, Formal shoes and jeans.
+- **Category Performance** : **Fashion** dominates at **$5212.10K (65% of total sales)**, followed by Home & Furniture(16%) , Auto & Accessories(14%) and Electronics(5%). Top selling products include T-shirts, Titan watches , Running shoes, Formal shoes and jeans.
 - **Regional Performance** : The **Central region** generates the highest revenue
 - **Shipping Cost Paradox** : **Standard class** shipping is the most expensive option at an average of **$8 per order** while taking **5 days** to deliver, whereas **same day** shipping averages **$6 per order**.
 - **Priority vs Delivery Speed** : Critical priority orders takes about 4 days to deliver
